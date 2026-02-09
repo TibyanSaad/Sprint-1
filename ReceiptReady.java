@@ -7,6 +7,10 @@ public class ReceiptReady {
                 +sep1+
                 "\nItem \t\t Price\n"
                 +sep2+
-                "\nApple\t\t $1.50\nBanana\t\t $0.75\nOrange\t\t $2.00\n");
+                "\nApple\t\t $1.50\nBanana\t\t $0.75\nOrange\t\t $2.00\n"
+                +sep2+
+                "\nTotal\t\t $4.25\n"
+                +sep1
+                        );
     }
 }
