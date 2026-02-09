@@ -4,9 +4,11 @@ public class MultiplicationMarvel {
         String sep2 = "----------------------------------------";
         System.out.println(sep1+
                             "\n\tMULTIPLICATION TABLE\n"
-                            +sep1+
-                            "\n1\t2\t3\t4\t5\t6\t7\t8\t9\t10\n"
-                            +sep2
-                            );
+                            +sep1);
+                           for(int i=1;i<=10;i++){
+                               System.out.print(i+"\t");
+                           }
+        System.out.println("\n"+sep2);
+
     }
 }
